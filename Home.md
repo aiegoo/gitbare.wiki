@@ -1,4 +1,11 @@
 Welcome to the gitbare wiki!
+> flashcard
+
+`sudo git update-server-info`
+
+`sudo chown -R www-data:www-data .`
+
+`sudo chmod -R 755 .`
 
 ## How to Set up the HTTP Git Server for Private Projects
 14 May 2020 10:00am, by Jack Wallen
@@ -143,7 +150,15 @@ Now we’ll initialize the repository with the command:
 `sudo git --bare init`
 
 Next, we want to update the Git server, so it’s aware of the changes. Issue the command:
+`sudo git update-server-info`
 
+Change the ownership of the new repository with the command:
+
+`sudo chown -R www-data:www-data .`
+
+Change the permissions of the repository with the command:
+
+`sudo chmod -R 755 .`
 `sudo git update-server-info`
 
 Change the ownership of the new repository with the command:
